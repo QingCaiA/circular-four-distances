@@ -1,0 +1,1050 @@
+7c891c529319081e8a7309a09a1d487c6d6ff7cfadb033d47a7634e31d98d62c Four/Base.lean
+18520512da5ff20047ad55008343a560f25be2bbd1ee1601bac6d4bdd98ad6f4 Four/Graph.lean
+1b80b7586d9057db79d38970927c8cacb9dbb3deb754490d1261797dfcc8526a Four/Bezout.lean
+8de3223ee25538e24de7521f8fcf34cf069d194d384672683824b1f0697846bb Four/Bridge.lean
+598559c837d1c09c9fb4dcfed6955b103860cb3c15aab63d0393d13fb32d3089 Four/Local.lean
+7cee9c066b9b33e80f15acd5213be0d2c421f538150267e5271aa50a3d600aac Four/Average.lean
+2348e4007a316451e72aea29f23de4abcb85af0b309f241d2cf15ca3f58a1e96 Four/Ranks.lean
+32027a8165bed2c1e8b96247de81fbe5733dc02b92ecf1f1690d3313fc5b3c2f Four/Winding.lean
+df280d935c05aadcf8e6770bcb616b30f0a4e94340c85098b6939aea4bb0d71f Four/Estimate.lean
+a93d35f0d31882f57ca54dad56e62329b26d8ed27787eee30c6488ab48794fce Four/Upper.lean
+af60a24b8df49c97b13d6b8056c7cce429e81d9edbf869761189ddcc39de1cdf Four/Oriented.lean
+014333ff5509273276ab0065b3e4262d8010c887f64a6f65c4c7b6f6341c557e Four/Exact.lean
+e5b3b96ed726894f5f09203b9da2f1d4392032231b8ca39552b45391f00d3857 Four/Period.lean
+c09e6e1e25bbbfd7c10a2158847f4b9d3340792e44ec0166ee7c5903ad911107 Four/Rigidity.lean
+1aed7a70521ada0af465a08dcb6ad452acc6d4fa95dd46022b1645a35dfed0a5 Four/Align.lean
+b5b81d658e57b2e553e6cb946dac96cadbeb34923af45e6d2bb0e52e41a5eeec Four/Saturation.lean
+2f4eacddd07aa2e7884f399f7b2b2696fef6001667f72beadacf8d5946d61706 Four/Tight.lean
+9f6b04906e9fdd5e65c2e291772db0f7b05e236e33b048a603a44b550dd404a6 Four/Form.lean
+e4fffc95dfe2806df16142870d12d7bb1f3dc2fc8d4339423a57fd2a7e8f78ad Four/Cycles.lean
+78340b836e936084c20458836145034074afb4c810559853d87591d079da49d1 Four/Exist.lean
+64226e0dc4d35bac6de5f9a037486ae74bd269fce976ae9da8b01e79b2113456 Four/Unique.lean
+585c4516dc6f9429c0c9e5655c9045b02c09d07b23259c6fe1f7d461ef3fd54c Four/Mixed.lean
+4c54196ca54545abaf8a766862ac08a517704897541ebf5b1f39dd4b050106cd Four/Classification.lean
+4092645d1b0aa7970636b9ea2e2a685c8b732099784c8f79e75263c38928b71f Four/Project.lean
+2b8d45de952661e06465e59bd7849da077d2d2f9785f8f4707fc88c45bd29ac4 Four/Routes.lean
+40c7a5826a437c11ebf0a0d3737488cb8e2d666377f1e707b27bd3439c6c89bb Four/Slack.lean
+a0f9b9b858bd34428eb46210febdc4adc7d4272c32367bb7f51d5cfea524a2b4 Four/Dilation.lean
+9440b2db6caebd014946f685cea383f40422f2b6b80aaf960229be0d2f674091 Four/Obstruction.lean
+af7fb3da86da1f06fdd2d5fdb36d321656ce99c4d0a60c05640c4673b80cb4a6 Four.lean
+242814cadd0dc1d90398a9761c416c4e645e6f9c3e5faf4bd30c7205d883be2d Audit.lean
+dec49145613d5440f9fb99708f7ad95f5f7db3728e8c582570071ba9e5669e84 Replay.lean
+71b0da31ec58b061b24117a358db3fcb292553b4b9a32ffec560d7edb7317640 lakefile.toml
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea lean-toolchain
+beba06314222c5ffe87dc50ea08a7ca8b77e6dec0258e9e969fc4370c57b0e5d lake-manifest.json
+6338e209e2840c1c7eb453d65981d51242b98ddfdb5554ff6427b133d08516f9 verify.py
+LF SHA-256. Source scan OK for 29 proof modules.
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+$ lean -DwarningAsError=true -o <fresh>/Four/Base.olean Four/Base.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Graph.olean Four/Graph.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Bezout.olean Four/Bezout.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Bridge.olean Four/Bridge.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Local.olean Four/Local.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Average.olean Four/Average.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Ranks.olean Four/Ranks.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Winding.olean Four/Winding.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Estimate.olean Four/Estimate.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Upper.olean Four/Upper.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Oriented.olean Four/Oriented.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Exact.olean Four/Exact.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Period.olean Four/Period.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Rigidity.olean Four/Rigidity.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Align.olean Four/Align.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Saturation.olean Four/Saturation.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Tight.olean Four/Tight.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Form.olean Four/Form.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Cycles.olean Four/Cycles.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Exist.olean Four/Exist.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Unique.olean Four/Unique.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Mixed.olean Four/Mixed.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Classification.olean Four/Classification.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Project.olean Four/Project.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Routes.olean Four/Routes.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Slack.olean Four/Slack.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Dilation.olean Four/Dilation.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four/Obstruction.olean Four/Obstruction.lean
+exit 0
+$ lean -DwarningAsError=true -o <fresh>/Four.olean Four.lean
+exit 0
+$ lean -DwarningAsError=true Audit.lean
+def Four.Adj : Nat → Nat → Int → Int → Prop :=
+fun x y a b => (a - b).natAbs ∈ [x, y, y - x, x + y]
+def Four.Standard : Nat → Nat → Int → Int → (Int → Int) → Prop :=
+fun x y p q c =>
+  (∀ (t : Int), 0 ≤ c t ∧ c t < p) ∧ ∀ (a b : Int), Adj x y a b → q ≤ ↑(c a - c b).natAbs ∧ ↑(c a - c b).natAbs ≤ p - q
+def Four.Exact : Nat → Nat → Int → Int → Prop :=
+fun x y a b =>
+  0 < b ∧
+    2 * b ≤ a ∧ (∃ c, Standard x y a b c) ∧ ∀ (p q : Int), 0 < q → ∀ (c : Int → Int), Standard x y p q c → a * q ≤ p * b
+def Four.ratio : Nat → Nat → Int × Int :=
+fun x y =>
+  let g := x.gcd y;
+  let u := x / g;
+  let v := y / g;
+  if u % 2 = 1 ∧ v % 2 = 1 then (num u v, den u v) else (4, 1)
+def Four.num : Nat → Nat → Int :=
+fun x y => 2 * ↑y + ell x
+def Four.den : Nat → Nat → Int :=
+fun x y => (num x y - 1) / 4
+def Four.ell : Nat → Int :=
+fun x => if x % 4 = 3 then ↑x else ↑x - 2
+def Four.Coloring : Nat → Nat → Int → Int → (Int → Int) → Prop :=
+fun x y p q c =>
+  (∀ (t : Int), 0 ≤ c t ∧ c t < p) ∧
+    ∀ (t : Int),
+      Four.Sep p q (c t) (c (t + ↑x)) ∧
+        Four.Sep p q (c t) (c (t + ↑y)) ∧ Four.Sep p q (c t) (c (t + ↑x + ↑y)) ∧ Four.Sep p q (c (t + ↑x)) (c (t + ↑y))
+def Four.Sep : Int → Int → Int → Int → Prop :=
+fun p q a b => q ≤ (b - a) % p ∧ (b - a) % p ≤ p - q
+def Four.Pattern : Int → Int → Int → Int → Prop :=
+fun h v h' v' =>
+  h = 2 ∧ h' = 2 ∧ (v = 1 ∨ v = 3) ∧ v' = v ∨
+    v = 2 ∧ v' = 2 ∧ (h = 1 ∨ h = 3) ∧ h' = h ∨ (h = 1 ∨ h = 3) ∧ v = 4 - h ∧ h' = v ∧ v' = h
+def Four.Certificate : Nat → Nat → Int → Int → Int → Int → (Int → Int) → Prop :=
+fun x y p q r k c =>
+  Wind x y (errors p q c x) (errors p q c y) k p ∧
+    (∀ (t : Int), (seg (ranks p q c x) (↑x) t y - seg (ranks p q c y) (↑y) t x + k) % 4 = 0) ∧
+      LocalData x y (ranks p q c x) (ranks p q c y) (errors p q c x) (errors p q c y) r ∧
+        Budget x y (errors p q c x) (errors p q c y) k p
+def Four.Form : Nat → Nat → Int → Int → Int → (Int → Int) → Prop :=
+fun x y p q m c =>
+  (∀ (t : Int), (c (t + ↑x) - c t) % p = 2 * q + 1) ∧
+    (∀ (t : Int), ranks p q c y (t + ↑x) = ranks p q c y t) ∧
+      (∀ (t : Int), ranks p q c y t = 1 ∨ ranks p q c y t = 3) ∧
+        (∀ (t : Int), (c (t + ↑y) - c t) % p = if ranks p q c y t = 3 then p - q else q) ∧
+          ∀ (t : Int), seg (reverseMark (ranks p q c y)) (↑y) t x = m
+def Four.SignedForm : Nat → Nat → Int → Int → Int → (Int → Int) → Prop :=
+fun x y p q m c => ∃ u, (u = c ∨ u = mirror p c) ∧ Form x y p q m u
+def Four.turns : Nat → Int :=
+fun x => if x % 4 = 3 then 0 else 1
+def Four.Equivalent : Int → (Int → Int) → (Int → Int) → Prop :=
+fun p c d => ∃ s k, (∀ (t : Int), (c t - d (t + s)) % p = k) ∨ ∀ (t : Int), (c t + d (t + s)) % p = k
+def Four.Repeats : (Int → Int) → Int → Prop :=
+fun c n => ∀ (t : Int), c (t + n) = c t
+def Four.Spectrum : (Int → Int) → Int → Prop :=
+fun c n => 0 < n ∧ ∀ (d : Nat), Repeats c ↑d ↔ n ∣ ↑d
+def Four.Tie : Nat → Nat → Prop :=
+fun x y => x % 4 = 1 ∧ y = x + 2
+def Four.modeLength : Nat → Int → Int → Int :=
+fun x p m => if m = 0 then p else ↑x * p
+def Four.firstPeriod : Nat → Nat → Int :=
+fun x y => modeLength x (num x y) (turns x)
+def Four.PeriodFour : Nat → Nat → Nat → Prop :=
+fun x y d => ∃ c, Coloring x y 4 1 c ∧ ∀ (t : Int), c (t + ↑d) = c t
+def Four.evenDistance : Nat → Nat → Nat :=
+fun x y => if x % 2 = 0 then x else y
+Four.standard_iff {x y : Nat} (hxy : x < y) {p q : Int} {c : Int → Int} : Standard x y p q c ↔ Coloring x y p q c
+'Four.standard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.scale_iff {x y g : Nat} (hg : 0 < g) {p q : Int} : (∃ c, Coloring (g * x) (g * y) p q c) ↔ ∃ c, Coloring x y p q c
+'Four.scale_iff' depends on axioms: [propext, Quot.sound]
+Four.parameters {x y : Nat} (hx : x % 2 = 1) (hy : y % 2 = 1) (hxy : x < y) : 0 < den x y ∧ num x y = 4 * den x y + 1
+'Four.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.upper_odd_period {x y : Nat} (hxy : x < y) (hc : x.gcd y = 1) (hx : x % 2 = 1) (hy : y % 2 = 1) :
+  ∃ c, Coloring x y (num x y) (den x y) c ∧ ∀ (t : Int), c (t + ↑x * num x y) = c t
+'Four.upper_odd_period' depends on axioms: [propext, Quot.sound]
+Four.upper_mixed_period {x y : Nat} (hx : 0 < x) (hxy : x < y) (hc : x.gcd y = 1) (hp : x % 2 ≠ y % 2) :
+  ∃ c, Coloring x y 4 1 c ∧ ∀ (t : Int), c (t + (if x % 2 = 0 then ↑x else ↑y) * 4) = c t
+'Four.upper_mixed_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.lower_odd {x y : Nat} (hx : x % 2 = 1) (hy : y % 2 = 1) (hxy : x < y) (hg : x.gcd y = 1) {p q : Int} (hq : 0 < q)
+  {c : Int → Int} (hc : Coloring x y p q c) : num x y * q ≤ p * den x y
+'Four.lower_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.exact_odd {x y : Nat} (hx : x % 2 = 1) (hy : y % 2 = 1) (hxy : x < y) (hg : x.gcd y = 1) :
+  Exact x y (num x y) (den x y)
+'Four.exact_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.exact_mixed {x y : Nat} (hx : 0 < x) (hxy : x < y) (hg : x.gcd y = 1) (hp : x % 2 ≠ y % 2) : Exact x y 4 1
+'Four.exact_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.exact_all {x y : Nat} (hx : 0 < x) (hxy : x < y) : Exact x y (ratio x y).fst (ratio x y).snd
+'Four.exact_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.rank_result {x y : Nat} (hx : x % 2 = 1) (hy : y % 2 = 1)
+  (conn :
+    ∀ (P : Int → Prop), (∀ (t : Int), P (t + ↑x) ↔ P t) → (∀ (t : Int), P (t + ↑y) ↔ P t) → P 0 → ∀ (t : Int), P t)
+  (H V : Int → Int) (pat : ∀ (t : Int), Pattern (H t) (V t) (H (t + ↑y)) (V (t + ↑x))) (k : Int)
+  (hol : ∀ (t : Int), (seg H (↑x) t y - seg V (↑y) t x + k) % 4 = 0) :
+  k ≠ 0 ∧
+    (k = 1 →
+      (∀ (t : Int), V t = 2) ∨ (∀ (t : Int), H t = 2) ∧ (x % 4 = 1 → ∀ (t : Int), ∃ i, i < x ∧ V (t + ↑i * ↑y) = 3))
+'Four.rank_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.winding {x y : Nat} (conn : Linked x y) {p q : Int} (hp : 0 < p) (c : Int → Int)
+  (curl :
+    ∀ (t : Int),
+      err p q (c t) (c (t + ↑x)) + err p q (c (t + ↑x)) (c (t + ↑x + ↑y)) =
+        err p q (c t) (c (t + ↑y)) + err p q (c (t + ↑y)) (c (t + ↑x + ↑y))) :
+  ∃ k,
+    Wind x y (fun t => err p q (c t) (c (t + ↑x))) (fun t => err p q (c t) (c (t + ↑y))) k p ∧
+      ∀ (t : Int),
+        (seg (fun s => step p q (c s) (c (s + ↑x))) (↑x) t y - seg (fun s => step p q (c s) (c (s + ↑y))) (↑y) t x +
+              k) %
+            4 =
+          0
+'Four.winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.budget {x y : Nat} {H V : Int → Int} {k p : Int} (w : Wind x y H V k p) (bh : ∃ m, ∀ (t : Int), (H t).natAbs ≤ m)
+  (bv : ∃ m, ∀ (t : Int), (V t).natAbs ≤ m) : Budget x y H V k p
+'Four.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.estimate {x y : Nat} (hx : x % 2 = 1) (hy : y % 2 = 1) (hxy : x < y) (conn : Linked x y) (h v H V : Int → Int)
+  {k p r : Int} (hp : 0 < p) (hr : 0 ≤ r) (hk : 0 ≤ k)
+  (hol : ∀ (t : Int), (seg h (↑x) t y - seg v (↑y) t x + k) % 4 = 0) (loc : LocalData x y h v H V r)
+  (avg : Budget x y H V k p) : p ≤ num x y * r
+'Four.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.rigidity {x y : Nat} (hx : x % 2 = 1) (hy : y % 2 = 1) (hxy : x < y) (conn : Linked x y) (h v H V : Int → Int)
+  {k : Int} (hk : 0 ≤ k) (hol : ∀ (t : Int), (seg h (↑x) t y - seg v (↑y) t x + k) % 4 = 0)
+  (loc : LocalData x y h v H V 1) (avg : Budget x y H V k (num x y)) :
+  k = 1 ∧
+    ((x % 4 = 1 ∧ y = x + 2 ∧ ∀ (t : Int), v t = 2) ∨
+      (∀ (t : Int), h t = 2) ∧ ∀ (t : Int), seg (reverseMark v) (↑y) t x = if x % 4 = 3 then 0 else 1)
+'Four.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.saturated {x y : Nat} (hy : 2 ≤ y) {H V : Int → Int} {p : Int} (hp : 2 * ↑y + ↑x - 2 ≤ p) (wind : Wind x y H V 1 p)
+  (hh : ∀ (t : Int), H t = 2 ∨ H t = -2) (vv : ∀ (t : Int), V t + V (t + ↑x) ≥ -2) (t : Int) : H t = 2
+'Four.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.normal_form {x y : Nat} (hx : x % 2 = 1) (hy : y % 2 = 1) (hxy : x < y) (hg : x.gcd y = 1) (hq : 1 < den x y)
+  {c : Int → Int} (hc : Coloring x y (num x y) (den x y) c) :
+  SignedForm x y (num x y) (den x y) (turns x) c ∨ x % 4 = 1 ∧ y = x + 2 ∧ SignedForm y x (num x y) (den x y) 0 c
+'Four.normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.realize {x y : Nat} (hx : x % 2 = 1) (hy : y % 2 = 1) (hxy : x < y) (hg : x.gcd y = 1) (hq : 1 < den x y) :
+  (∃ c, Coloring x y (num x y) (den x y) c ∧ SignedForm x y (num x y) (den x y) (turns x) c) ∧
+    (x % 4 = 1 → y = x + 2 → ∃ c, Coloring x y (num x y) (den x y) c ∧ SignedForm y x (num x y) (den x y) 0 c)
+'Four.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.unique_mode {x y : Nat} {p q m : Int} {c d : Int → Int} (hg : x.gcd y = 1) (hm : m = 0 ∨ m = 1)
+  (hc : SignedForm x y p q m c) (hd : SignedForm x y p q m d) : Equivalent p c d
+'Four.unique_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.different_modes {x y : Nat} {p q m n : Int} {c d : Int → Int} (hp : p = 4 * q + 1) (hq : 1 < q)
+  (hc : SignedForm x y p q m c) (hd : SignedForm y x p q n d) : ¬Equivalent p c d
+'Four.different_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.mode_periods {x y : Nat} {p q m : Int} {c : Int → Int} (hx : 0 < x) (hg : x.gcd y = 1) (hp : p = 4 * q + 1)
+  (hq : 0 < q) (hm : m = 0 ∨ m = 1) (range : ∀ (t : Int), 0 ≤ c t ∧ c t < p) (hc : SignedForm x y p q m c) (d : Nat) :
+  Repeats c ↑d ↔ modeLength x p m ∣ ↑d
+'Four.mode_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.classification {x y : Nat} (hx : x % 2 = 1) (hy : y % 2 = 1) (hxy : x < y) (hg : x.gcd y = 1) (hq : 1 < den x y) :
+  let p := num x y;
+  let q := den x y;
+  let n := firstPeriod x y;
+  ∃ a,
+    Standard x y p q a ∧
+      Spectrum a n ∧
+        (¬Tie x y → ∀ (c : Int → Int), Standard x y p q c → Equivalent p c a ∧ Spectrum c n) ∧
+          (Tie x y →
+            ∃ b,
+              Standard x y p q b ∧
+                Spectrum b p ∧
+                  ¬Equivalent p a b ∧
+                    ∀ (c : Int → Int),
+                      Standard x y p q c → Equivalent p c a ∧ Spectrum c n ∨ Equivalent p c b ∧ Spectrum c p)
+'Four.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.small_case {x y : Nat} (hx : x % 2 = 1) (hy : y % 2 = 1) (hxy : x < y) : den x y = 1 ↔ x = 1 ∧ y = 3
+'Four.small_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.five_periods {c : Int → Int} (hc : Coloring 1 3 5 1 c) (d : Nat) : Repeats c ↑d ↔ 5 ∣ ↑d
+'Four.five_periods' depends on axioms: [propext, Quot.sound]
+Four.mixed_period_iff {x y : Nat} (hp : x % 2 ≠ y % 2) {k m : Nat} (he : evenDistance x y = 2 ^ k * m) (hm : m % 2 = 1)
+  (d : Nat) : PeriodFour x y d ↔ 2 ^ (k + 1) ∣ d
+'Four.mixed_period_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.mixed_periods {x y : Nat} (hx : 0 < x) (hy : 0 < y) (hp : x % 2 ≠ y % 2) :
+  ∃ k m, evenDistance x y = 2 ^ k * m ∧ m % 2 = 1 ∧ ∀ (d : Nat), PeriodFour x y d ↔ 2 ^ (k + 1) ∣ d
+'Four.mixed_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.dilation {x y : Nat} (hx : x % 2 = 1) (hy : y % 2 = 1) (hxy : x < y) (hg : x.gcd y = 1) {m : Int} (hm : 0 < m)
+  (c : Int → Int) :
+  Standard x y (m * num x y) (m * den x y) c ↔
+    ∃ b u, 0 ≤ b ∧ b < m ∧ Standard x y (num x y) (den x y) u ∧ ∀ (t : Int), c t = m * u t + b
+'Four.dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.factor_optimum {p q P Q : Int} (hq : 0 < q) (hQ : 0 < Q) (hP : P = 4 * Q + 1) (eq : p * Q = P * q) :
+  ∃ m, 0 < m ∧ p = m * P ∧ q = m * Q
+'Four.factor_optimum' depends on axioms: [propext, Quot.sound]
+Four.no_constant_step {x y : Nat} (hx : 1 < x) (h4 : x % 4 = 1) (hy : y % 2 = 1) (gap : x + 2 < y) (hg : x.gcd y = 1)
+  {p q : Int} (hq : 0 < q) (eq : p * den x y = num x y * q) {c : Int → Int} (hc : Standard x y p q c) :
+  ¬∃ a, ∀ (t : Int), (c (t + 1) - c t) % p = a
+'Four.no_constant_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Four.no_affine {x y : Nat} (hx : 1 < x) (h4 : x % 4 = 1) (hy : y % 2 = 1) (gap : x + 2 < y) (hg : x.gcd y = 1)
+  {p q : Int} (hq : 0 < q) (eq : p * den x y = num x y * q) (a b : Int) : ¬Standard x y p q fun t => (a * t + b) % p
+'Four.no_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -DwarningAsError=true --run Replay.lean
+read Four.Base  13 constants
+read Four.Graph  27 constants
+read Four.Bezout  4 constants
+read Four.Bridge  4 constants
+read Four.Local  60 constants
+read Four.Average  18 constants
+read Four.Ranks  30 constants
+read Four.Winding  16 constants
+read Four.Estimate  36 constants
+read Four.Upper  79 constants
+read Four.Oriented  48 constants
+read Four.Exact  10 constants
+read Four.Period  4 constants
+read Four.Rigidity  46 constants
+read Four.Align  25 constants
+read Four.Saturation  9 constants
+read Four.Tight  19 constants
+read Four.Form  44 constants
+read Four.Cycles  39 constants
+read Four.Exist  17 constants
+read Four.Unique  41 constants
+read Four.Mixed  37 constants
+read Four.Classification  17 constants
+read Four.Project  12 constants
+read Four.Routes  26 constants
+read Four.Slack  14 constants
+read Four.Dilation  57 constants
+read Four.Obstruction  18 constants
+read Four  0 constants
+kernel replay OK  770 constants
+Four.seg_succ  []
+Four.seg_zero  []
+Four.standard_iff._proof_5  [propext]
+Four.standard_iff._proof_10  [propext, Quot.sound]
+Four.standard_iff._proof_13  [propext, Quot.sound]
+Four.sep_abs  [propext, Quot.sound, Classical.choice]
+Four.standard_iff._proof_8  [propext, Quot.sound]
+Four.standard_iff._proof_9  [propext, Quot.sound]
+Four.standard_iff._proof_7  [propext, Quot.sound]
+Four.standard_iff._proof_12  [propext, Quot.sound]
+Four.standard_iff._proof_1  [propext, Quot.sound]
+Four.standard_iff._proof_4  [propext, Quot.sound]
+Four.standard_iff  [propext, Quot.sound, Classical.choice]
+Four.sep_abs._proof_5  [propext, Quot.sound]
+Four.sep_abs._proof_1  [propext, Quot.sound]
+Four.sep_abs._proof_4  [propext, Quot.sound]
+Four.sep_abs._proof_2  [propext, Quot.sound]
+Four.sep_abs._proof_3  [Classical.choice, propext, Quot.sound]
+Four.standard_iff._proof_6  [propext]
+Four.standard_iff._proof_2  [propext, Quot.sound]
+Four.standard_iff._proof_3  [propext, Quot.sound]
+Four.Adj.eq_1  []
+Four.standard_iff._proof_11  [propext, Quot.sound]
+Four.standard_iff._proof_14  [Classical.choice, propext, Quot.sound]
+Four.scale_iff._proof_1  [propext, Quot.sound]
+Four.scale_iff  [propext, Quot.sound]
+Four.sep_abs._proof_6  [Classical.choice, propext, Quot.sound]
+Four.bezout  [propext, Quot.sound]
+_private.Four.Bezout.0.Four.coefficients._proof_1  [propext, Quot.sound]
+_private.Four.Bezout.0.Four.coefficients._proof_2  [propext, Quot.sound]
+_private.Four.Bezout.0.Four.coefficients  [propext, Quot.sound]
+_private.Four.Local.0.Four.rank3  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_6  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_23  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_13  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_10  [propext, Quot.sound]
+Four.rk.eq_1  []
+_private.Four.Local.0.Four.order_at._proof_6  [propext, Quot.sound]
+_private.Four.Local.0.Four.order_at._proof_3  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_18  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_31  [Classical.choice, propext, Quot.sound]
+Four.step.eq_1  []
+_private.Four.Local.0.Four.rank3._proof_1  [propext, Quot.sound]
+_private.Four.Local.0.Four.order_at._proof_2  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_27  [Classical.choice, propext, Quot.sound]
+Four.rank_range  [propext, Quot.sound, Classical.choice]
+Four.Pattern.eq_1  []
+_private.Four.Local.0.Four.clique_data._proof_2  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_3  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data  [propext, Quot.sound, Classical.choice]
+_private.Four.Local.0.Four.clique_data._proof_12  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_32  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_15  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.rank1  [propext]
+Four.clique_size._proof_2  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_33  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_17  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_28  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_1  [propext, Quot.sound]
+_private.Four.Local.0.Four.rank2  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_19  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_4  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_5  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.order_at._proof_5  [propext, Quot.sound]
+_private.Four.Local.0.Four.order_at._proof_10  [propext, Quot.sound]
+_private.Four.Local.0.Four.order_at._proof_9  [propext, Quot.sound]
+_private.Four.Local.0.Four.order_at._proof_8  [propext, Quot.sound]
+Four.clique_size  [propext, Quot.sound]
+Four.clique_size._proof_1  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_7  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_22  [Classical.choice, propext, Quot.sound]
+Four.err.eq_1  []
+_private.Four.Local.0.Four.order_at._proof_7  [propext, Quot.sound]
+_private.Four.Local.0.Four.rank2._proof_1  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_8  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_9  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_21  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_30  [Classical.choice, propext, Quot.sound]
+Four.local_bounds  [propext, Quot.sound, Classical.choice]
+_private.Four.Local.0.Four.clique_data._proof_11  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_14  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_16  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_20  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_25  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_26  [propext, Quot.sound]
+_private.Four.Local.0.Four.rank3._proof_2  [propext, Quot.sound]
+_private.Four.Local.0.Four.order_at  [propext, Quot.sound]
+_private.Four.Local.0.Four.order_at._proof_4  [propext, Quot.sound]
+_private.Four.Local.0.Four.order_at._proof_1  [propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_29  [Classical.choice, propext, Quot.sound]
+_private.Four.Local.0.Four.clique_data._proof_24  [Classical.choice, propext, Quot.sound]
+_private.Four.Average.0.Four.Bal.sub  [propext, Quot.sound]
+_private.Four.Average.0.Four.bal_seg._proof_1  [propext, Quot.sound]
+_private.Four.Average.0.Four.Bal.sub._proof_1  [propext, Quot.sound]
+_private.Four.Average.0.Four.bal_pair._proof_1  [propext, Quot.sound]
+_private.Four.Average.0.Four.bal_seg  [Quot.sound, propext]
+_private.Four.Average.0.Four.bal_shift._proof_1  [propext, Quot.sound]
+_private.Four.Average.0.Four.bal_shift._proof_2  [propext, Quot.sound]
+_private.Four.Average.0.Four.Bal.some_nonpos._proof_1  [propext, Quot.sound]
+_private.Four.Average.0.Four.Bal.some_nonpos  [Classical.choice, propext, Quot.sound]
+_private.Four.Average.0.Four.Bal.scale  [propext]
+_private.Four.Average.0.Four.Bal.some_nonpos._proof_2  [propext, Quot.sound]
+Four.budget._proof_1  [propext, Quot.sound]
+Four.budget  [Classical.choice, propext, Quot.sound]
+_private.Four.Average.0.Four.bal_shift  [Quot.sound, propext]
+_private.Four.Average.0.Four.bal_pair  [propext, Quot.sound]
+_private.Four.Average.0.Four.Bal.add._proof_1  [propext, Quot.sound]
+_private.Four.Average.0.Four.Bal.add  [propext, Quot.sound]
+_private.Four.Ranks.0.Four.carry  [propext, Quot.sound]
+_private.Four.Ranks.0.Four.carry._proof_1  [propext, Quot.sound]
+_private.Four.Ranks.0.Four.sum_two  [propext, Quot.sound]
+_private.Four.Ranks.0.Four.transpose._proof_1  [Classical.choice, propext, Quot.sound]
+_private.Four.Ranks.0.Four.axes  [Classical.choice, propext, Quot.sound]
+_private.Four.Ranks.0.Four.sum_ones._proof_2  [propext, Quot.sound]
+_private.Four.Ranks.0.Four.sum_ones._proof_3  [propext, Quot.sound]
+_private.Four.Ranks.0.Four.crossing  [propext, Quot.sound, Classical.choice]
+_private.Four.Ranks.0.Four.sum_odd  [propext, Quot.sound]
+Four.rank_result._proof_5  [propext, Quot.sound]
+_private.Four.Ranks.0.Four.sum_ones  [propext, Quot.sound]
+Four.rank_result._proof_2  [Classical.choice, propext, Quot.sound]
+Four.rank_result._proof_3  [Classical.choice, propext, Quot.sound]
+_private.Four.Ranks.0.Four.sweep._proof_2  [propext, Quot.sound]
+_private.Four.Ranks.0.Four.sweep._proof_3  [Classical.choice, propext, Quot.sound]
+_private.Four.Ranks.0.Four.axes._proof_1  [propext, Quot.sound]
+Four.rank_result._proof_7  [propext, Quot.sound]
+_private.Four.Ranks.0.Four.sweep  [propext, Quot.sound, Classical.choice]
+_private.Four.Ranks.0.Four.sweep._proof_1  [propext, Quot.sound]
+Four.rank_result._proof_1  [propext, Quot.sound]
+Four.rank_result._proof_4  [propext, Quot.sound]
+Four.rank_result  [propext, Quot.sound, Classical.choice]
+_private.Four.Ranks.0.Four.crossing._proof_1  [propext, Quot.sound]
+_private.Four.Ranks.0.Four.sum_odd._proof_1  [propext, Quot.sound]
+_private.Four.Ranks.0.Four.sum_ones._proof_1  [propext, Quot.sound]
+_private.Four.Ranks.0.Four.sum_two._proof_1  [propext, Quot.sound]
+Four.rank_result._proof_6  [propext, Quot.sound]
+Four.rank_result._proof_8  [propext, Quot.sound]
+_private.Four.Ranks.0.Four.transpose  [Classical.choice, propext, Quot.sound]
+_private.Four.Ranks.0.Four.crossing._proof_2  [propext, Quot.sound]
+_private.Four.Winding.0.Four.strip._proof_1  [propext, Quot.sound]
+_private.Four.Winding.0.Four.along._proof_1  [propext, Quot.sound]
+_private.Four.Winding.0.Four.along  [propext, Quot.sound]
+_private.Four.Winding.0.Four.translate  [propext, Quot.sound]
+Four.winding  [propext, Quot.sound, Classical.choice]
+Four.winding._proof_1  [propext, Quot.sound]
+_private.Four.Winding.0.Four.atPoint  [propext, Quot.sound]
+_private.Four.Winding.0.Four.strip  [propext, Quot.sound]
+_private.Four.Winding.0.Four.atPoint._proof_2  [propext, Quot.sound]
+_private.Four.Winding.0.Four.translate._proof_1  [propext, Quot.sound]
+Four.linked  [propext, Quot.sound]
+_private.Four.Winding.0.Four.constantDiff._proof_2  [Classical.choice, propext, Quot.sound]
+_private.Four.Winding.0.Four.constantDiff._proof_1  [Classical.choice, propext, Quot.sound]
+_private.Four.Winding.0.Four.constantDiff  [propext, Quot.sound, Classical.choice]
+_private.Four.Winding.0.Four.along._proof_2  [propext, Quot.sound]
+_private.Four.Winding.0.Four.atPoint._proof_1  [propext, Quot.sound]
+_private.Four.Estimate.0.Four.combine._proof_1  [propext, Quot.sound]
+_private.Four.Estimate.0.Four.combine._proof_2  [propext, Quot.sound]
+Four.estimate._proof_8  [propext, Quot.sound]
+Four.estimate._proof_9  [Classical.choice, propext, Quot.sound]
+Four.estimate._proof_10  [propext, Quot.sound]
+Four.estimate._proof_13  [propext, Quot.sound]
+_private.Four.Estimate.0.Four.fine  [propext, Quot.sound]
+_private.Four.Estimate.0.Four.fine._proof_1  [propext, Quot.sound]
+Four.estimate._proof_2  [propext, Quot.sound]
+Four.estimate._proof_3  [propext, Quot.sound]
+Four.estimate._proof_4  [propext, Quot.sound]
+Four.estimate._proof_19  [propext, Quot.sound]
+Four.estimate  [propext, Quot.sound, Classical.choice]
+Four.estimate._proof_1  [propext, Quot.sound]
+Four.estimate._proof_5  [propext, Quot.sound]
+Four.estimate._proof_7  [propext, Quot.sound]
+Four.ell.eq_1  []
+_private.Four.Estimate.0.Four.blockSaving  [propext, Quot.sound]
+_private.Four.Estimate.0.Four.blockFloor._proof_1  [propext, Quot.sound]
+_private.Four.Estimate.0.Four.blockFloor  [propext, Quot.sound]
+_private.Four.Estimate.0.Four.combine  [propext, Quot.sound]
+Four.estimate._proof_12  [propext, Quot.sound]
+Four.estimate._proof_11  [propext, Quot.sound]
+Four.estimate._proof_14  [propext, Quot.sound]
+Four.estimate._proof_16  [propext, Quot.sound]
+_private.Four.Estimate.0.Four.blockSaving._proof_2  [propext, Quot.sound]
+_private.Four.Estimate.0.Four.blockSaving._proof_3  [propext, Quot.sound]
+_private.Four.Estimate.0.Four.coarse  [propext, Quot.sound]
+Four.num.eq_1  []
+Four.estimate._proof_18  [propext, Quot.sound]
+Four.estimate._proof_17  [propext, Classical.choice, Quot.sound]
+_private.Four.Estimate.0.Four.coarse._proof_1  [propext, Quot.sound]
+Four.estimate._proof_6  [propext, Quot.sound]
+Four.estimate._proof_15  [propext, Quot.sound, Classical.choice]
+_private.Four.Estimate.0.Four.blockSaving._proof_1  [propext, Quot.sound]
+_private.Four.Estimate.0.Four.blockSaving._proof_4  [propext, Quot.sound]
+Four.upper_mixed_period  [propext, Quot.sound, Classical.choice]
+_private.Four.Upper.0.Four.period_of_step  [propext, Quot.sound]
+Four.upper_odd  [propext, Quot.sound]
+Four.upper_mixed_period._proof_5  [propext, Quot.sound]
+_private.Four.Upper.0.Four.byShift._proof_2  [propext, Quot.sound]
+Four.tilted_odd  [propext, Quot.sound]
+_private.Four.Upper.0.Four.liftVertical  [propext, Quot.sound]
+Four.upper_mixed_period._proof_4  [propext, Quot.sound]
+_private.Four.Upper.0.Four.construct._proof_7  [propext, Quot.sound]
+Four.upper_mixed_period._proof_1  [propext, Quot.sound]
+Four.upper_odd_period._proof_2  [propext, Quot.sound]
+Four.upper_odd_period._proof_3  [propext, Quot.sound]
+_private.Four.Upper.0.Four.one_more._proof_1  [propext, Quot.sound]
+_private.Four.Upper.0.Four.one_more._proof_4  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_15  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_6  [propext, Quot.sound]
+_private.Four.Upper.0.Four.period_of_step._proof_2  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_2  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_3  [propext, Quot.sound]
+_private.Four.Upper.0.Four.construct._proof_5  [propext, Quot.sound]
+_private.Four.Upper.0.Four.liftHorizontal  [propext, Quot.sound]
+Four.upper_mixed  [propext, Quot.sound, Classical.choice]
+_private.Four.Upper.0.Four.tiltedSquare._proof_18  [propext, Quot.sound]
+Four.upper_odd_period._proof_6  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_11  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_14  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_16  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_10  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_13  [propext, Quot.sound]
+_private.Four.Upper.0.Four.one_more._proof_2  [propext, Quot.sound]
+_private.Four.Upper.0.Four.liftVertical._proof_5  [propext, Quot.sound]
+Four.tilted_odd._proof_5  [propext, Quot.sound]
+_private.Four.Upper.0.Four.one_more._proof_3  [propext, Quot.sound]
+_private.Four.Upper.0.Four.liftVertical._proof_4  [propext, Quot.sound]
+Four.tilted_odd._proof_1  [propext, Quot.sound]
+_private.Four.Upper.0.Four.liftVertical._proof_1  [propext, Quot.sound]
+Four.tilted_odd._proof_4  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_9  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_8  [propext, Quot.sound]
+Four.tilted_odd._proof_2  [propext, Quot.sound]
+_private.Four.Upper.0.Four.liftVertical._proof_3  [propext, Quot.sound]
+Four.tilted_odd._proof_3  [propext, Quot.sound]
+_private.Four.Upper.0.Four.liftVertical._proof_2  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_7  [propext, Quot.sound]
+_private.Four.Upper.0.Four.construct  [propext, Quot.sound]
+_private.Four.Upper.0.Four.mixedEven  [propext, Quot.sound]
+Four.upper_mixed_period._proof_6  [Classical.choice, propext, Quot.sound]
+Four.upper_odd_period._proof_8  [propext, Quot.sound]
+_private.Four.Upper.0.Four.liftHorizontal._proof_1  [propext, Quot.sound]
+Four.upper_odd_period._proof_7  [propext, Quot.sound]
+_private.Four.Upper.0.Four.construct._proof_2  [propext, Quot.sound]
+_private.Four.Upper.0.Four.mixedEven._proof_2  [propext, Quot.sound]
+_private.Four.Upper.0.Four.mixedEven._proof_3  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_5  [propext, Quot.sound]
+_private.Four.Upper.0.Four.construct._proof_3  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_19  [propext, Quot.sound]
+Four.upper_odd_period  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_4  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_1  [propext, Quot.sound]
+_private.Four.Upper.0.Four.period_of_step._proof_1  [propext, Quot.sound]
+_private.Four.Upper.0.Four.construct._proof_6  [propext, Quot.sound]
+_private.Four.Upper.0.Four.one_more  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_17  [propext, Quot.sound]
+Four.upper_odd_period._proof_5  [propext, Quot.sound]
+Four.upper_odd_period._proof_1  [propext, Quot.sound]
+Four.upper_odd_period._proof_4  [propext, Quot.sound]
+Four.upper_mixed_period._proof_3  [propext, Quot.sound]
+Four.upper_mixed_period._proof_2  [propext, Quot.sound]
+_private.Four.Upper.0.Four.byShift._proof_1  [propext, Quot.sound]
+_private.Four.Upper.0.Four.byShift  [propext, Quot.sound]
+_private.Four.Upper.0.Four.construct._proof_1  [propext, Quot.sound]
+_private.Four.Upper.0.Four.construct._proof_4  [propext, Quot.sound]
+_private.Four.Upper.0.Four.mixedEven._proof_4  [propext, Quot.sound]
+_private.Four.Upper.0.Four.mixedEven._proof_1  [propext, Quot.sound]
+_private.Four.Upper.0.Four.liftHorizontal._proof_2  [propext, Quot.sound]
+_private.Four.Upper.0.Four.liftHorizontal._proof_3  [propext, Quot.sound]
+_private.Four.Upper.0.Four.tiltedSquare._proof_12  [propext, Quot.sound]
+Four.orient  [propext, Quot.sound, Classical.choice]
+Four.parameters  [Classical.choice, propext, Quot.sound]
+Four.seg_neg._proof_1  [propext, Quot.sound]
+Four.seg_neg  [propext, Quot.sound]
+Four.mirror_err._proof_2  [propext, Quot.sound]
+Four.lower_odd._proof_2  [propext, Quot.sound]
+Four.backwards  [propext, Quot.sound, Classical.choice]
+Four.backwards._proof_1  [propext, Quot.sound]
+Four.mirror_err._proof_3  [propext, Quot.sound]
+Four.lower_odd._proof_3  [propext, Quot.sound]
+Four.four_le._proof_1  [propext, Quot.sound]
+Four.orient._proof_2  [propext, Quot.sound]
+Four.orient._proof_3  [propext, Quot.sound]
+Four.parameters._proof_2  [Classical.choice, propext, Quot.sound]
+_private.Four.Oriented.0.Four.errors_bdd._proof_2  [propext, Quot.sound]
+_private.Four.Oriented.0.Four.errors_bdd._proof_3  [propext, Quot.sound]
+_private.Four.Oriented.0.Four.reflect_sep  [propext, Quot.sound, Classical.choice]
+Four.mirror_err._proof_6  [propext, Quot.sound]
+Four.lower_odd._proof_6  [propext, Quot.sound]
+_private.Four.Oriented.0.Four.errors_bdd  [propext, Quot.sound]
+_private.Four.Oriented.0.Four.certify  [propext, Quot.sound, Classical.choice]
+Four.mirror_err._proof_8  [propext, Quot.sound]
+_private.Four.Oriented.0.Four.reflect_sep._proof_1  [Classical.choice, propext, Quot.sound]
+Four.mirror_err._proof_7  [propext, Quot.sound]
+Four.lower_odd._proof_7  [propext, Quot.sound]
+_private.Four.Oriented.0.Four.certify._proof_1  [propext, Quot.sound]
+Four.mirror_coloring  [Classical.choice, propext, Quot.sound]
+_private.Four.Oriented.0.Four.errors_bdd._proof_4  [propext, Quot.sound]
+_private.Four.Oriented.0.Four.errors_bdd._proof_1  [propext, Quot.sound]
+Four.mirror_err  [propext, Quot.sound, Classical.choice]
+Four.lower_odd  [propext, Classical.choice, Quot.sound]
+Four.orient._proof_1  [propext, Quot.sound]
+Four.parameters._proof_1  [Classical.choice, propext, Quot.sound]
+Four.four_le  [propext, Quot.sound]
+Four.mirror_err._proof_5  [propext, Quot.sound]
+Four.lower_odd._proof_5  [propext, Quot.sound]
+Four.backwards._proof_3  [propext, Quot.sound]
+Four.mirror_coloring._proof_1  [Classical.choice, propext, Quot.sound]
+Four.backwards._proof_2  [propext, Quot.sound]
+Four.mirror_err._proof_4  [propext, Quot.sound]
+Four.lower_odd._proof_4  [propext, Quot.sound]
+Four.square  [propext]
+Four.mirror_err._proof_1  [propext, Quot.sound]
+Four.lower_odd._proof_1  [propext, Quot.sound]
+Four.exact_all._proof_1  [propext, Quot.sound, Classical.choice]
+Four.exact_all  [propext, Quot.sound, Classical.choice]
+Four.exact_odd._proof_1  [propext, Quot.sound]
+Four.exact_all._proof_2  [propext, Quot.sound, Classical.choice]
+Four.exact_all._proof_3  [propext, Quot.sound]
+_private.Four.Exact.0.Four.exact_scale  [propext, Quot.sound, Classical.choice]
+Four.exact_odd  [propext, Classical.choice, Quot.sound]
+Four.exact_mixed  [propext, Quot.sound, Classical.choice]
+Four.horizontal_period  [propext, Quot.sound]
+_private.Four.Period.0.Four.returnCount  [propext, Quot.sound]
+_private.Four.Period.0.Four.returnCount._proof_1  [propext, Quot.sound]
+Four.numerator_period  [propext, Quot.sound]
+Four.rigidity._proof_17  [propext, Quot.sound, Classical.choice]
+Four.rigidity._proof_3  [propext, Quot.sound]
+_private.Four.Rigidity.0.Four.sumRanks._proof_3  [propext, Quot.sound]
+Four.rigidity._proof_2  [propext, Quot.sound]
+_private.Four.Rigidity.0.Four.sumRanks._proof_2  [propext, Quot.sound]
+_private.Four.Rigidity.0.Four.nonnegCharge  [propext]
+Four.rigidity._proof_12  [propext, Quot.sound]
+_private.Four.Rigidity.0.Four.swapBlocks  [propext, Quot.sound]
+Four.rigidity._proof_16  [propext, Quot.sound]
+Four.rigidity._proof_11  [propext, Quot.sound]
+Four.rigidity._proof_14  [propext, Classical.choice, Quot.sound]
+_private.Four.Rigidity.0.Four.constantAlong  [propext]
+_private.Four.Rigidity.0.Four.moveSteps  [propext]
+Four.rigidity._proof_8  [propext, Quot.sound]
+Four.rigidity._proof_9  [propext, Quot.sound]
+Four.rigidity._proof_24  [propext, Quot.sound]
+Four.rigidity._proof_15  [propext, Quot.sound]
+_private.Four.Rigidity.0.Four.boundCharge._proof_2  [propext, Quot.sound]
+Four.rigidity._proof_6  [propext, Quot.sound]
+Four.rigidity._proof_20  [propext, Quot.sound]
+_private.Four.Rigidity.0.Four.parallel  [propext]
+_private.Four.Rigidity.0.Four.swapBlocks._proof_1  [propext, Quot.sound]
+_private.Four.Rigidity.0.Four.sumCharge  [propext]
+_private.Four.Rigidity.0.Four.rotate  [propext, Quot.sound]
+_private.Four.Rigidity.0.Four.boundCharge  [propext, Quot.sound]
+Four.rigidity._proof_18  [propext, Quot.sound]
+_private.Four.Rigidity.0.Four.invariant._proof_1  [propext, Quot.sound]
+Four.rigidity._proof_19  [propext, Quot.sound]
+_private.Four.Rigidity.0.Four.sumRanks._proof_1  [propext, Quot.sound]
+Four.rigidity._proof_1  [propext, Quot.sound]
+Four.rigidity._proof_4  [propext, Quot.sound]
+_private.Four.Rigidity.0.Four.rotate._proof_1  [propext, Quot.sound]
+_private.Four.Rigidity.0.Four.boundCharge._proof_1  [propext, Quot.sound]
+Four.rigidity._proof_13  [propext, Quot.sound]
+Four.rigidity._proof_23  [propext, Quot.sound]
+Four.rigidity._proof_10  [propext, Quot.sound]
+Four.reverseMark.eq_1  []
+Four.rigidity._proof_21  [propext, Quot.sound]
+Four.rigidity._proof_7  [propext, Quot.sound]
+Four.rigidity._proof_22  [propext, Quot.sound]
+Four.mark_period  [propext, Quot.sound]
+Four.rigidity._proof_5  [propext, Quot.sound]
+_private.Four.Rigidity.0.Four.invariant  [propext, Quot.sound]
+_private.Four.Rigidity.0.Four.sumRanks  [propext, Quot.sound]
+Four.rigidity  [propext, Quot.sound, Classical.choice]
+_private.Four.Align.0.Four.afterReverse._proof_8  [propext, Quot.sound]
+_private.Four.Align.0.Four.afterReverse._proof_9  [propext, Quot.sound]
+Four.align  [propext, Quot.sound, Classical.choice]
+_private.Four.Align.0.Four.afterReverse._proof_7  [propext, Quot.sound]
+Four.align._proof_10  [propext, Quot.sound]
+Four.align._proof_5  [propext, Quot.sound]
+Four.align._proof_1  [propext, Quot.sound]
+Four.align._proof_4  [propext]
+_private.Four.Align.0.Four.repeatX  [propext]
+_private.Four.Align.0.Four.afterReverse._proof_5  [propext, Quot.sound]
+_private.Four.Align.0.Four.afterReverse._proof_1  [propext, Quot.sound]
+_private.Four.Align.0.Four.afterReverse._proof_4  [propext, Quot.sound]
+Four.align._proof_8  [propext, Quot.sound]
+Four.align._proof_9  [propext, Quot.sound]
+Four.align._proof_6  [propext, Quot.sound]
+_private.Four.Align.0.Four.existsReverse  [propext]
+_private.Four.Align.0.Four.afterReverse._proof_6  [propext, Quot.sound]
+_private.Four.Align.0.Four.afterReverse._proof_2  [propext, Quot.sound]
+_private.Four.Align.0.Four.afterReverse._proof_3  [propext, Quot.sound]
+Four.align._proof_11  [propext, Quot.sound]
+Four.align._proof_12  [propext, Quot.sound]
+_private.Four.Align.0.Four.afterReverse  [Classical.choice, propext, Quot.sound]
+Four.align._proof_2  [propext, Quot.sound]
+Four.align._proof_3  [propext, Quot.sound]
+Four.align._proof_7  [propext, Quot.sound]
+Four.saturated._proof_1  [propext, Quot.sound]
+_private.Four.Saturation.0.Four.singleLoss._proof_1  [propext, Quot.sound]
+_private.Four.Saturation.0.Four.singleLoss._proof_4  [propext, Quot.sound]
+Four.saturated  [propext, Quot.sound, Classical.choice]
+_private.Four.Saturation.0.Four.pairLower  [propext, Quot.sound]
+_private.Four.Saturation.0.Four.pairLower._proof_1  [propext, Quot.sound]
+_private.Four.Saturation.0.Four.singleLoss._proof_2  [Classical.choice, propext, Quot.sound]
+_private.Four.Saturation.0.Four.singleLoss._proof_3  [propext, Quot.sound]
+_private.Four.Saturation.0.Four.singleLoss  [propext, Quot.sound, Classical.choice]
+Four.tight._proof_18  [propext, Quot.sound]
+Four.tight._proof_1  [propext, Quot.sound]
+Four.tight._proof_4  [propext, Quot.sound]
+Four.tight._proof_10  [propext, Quot.sound]
+Four.tight._proof_13  [propext, Quot.sound]
+Four.tight._proof_7  [propext, Classical.choice, Quot.sound]
+Four.tight._proof_5  [propext, Quot.sound]
+Four.tight  [propext, Quot.sound, Classical.choice]
+Four.tight._proof_17  [propext, Quot.sound]
+Four.tight._proof_2  [propext, Quot.sound]
+Four.tight._proof_3  [propext, Quot.sound]
+Four.tight._proof_12  [propext, Quot.sound]
+Four.tight._proof_11  [propext, Quot.sound]
+Four.tight._proof_14  [propext, Quot.sound]
+Four.tight._proof_16  [propext, Quot.sound]
+Four.tight._proof_8  [propext, Classical.choice, Quot.sound]
+Four.tight._proof_9  [propext, Quot.sound]
+Four.tight._proof_15  [propext, Quot.sound]
+Four.tight._proof_6  [propext, Quot.sound]
+Four.normal_form._proof_1  [propext, Quot.sound]
+Four.normal_form._proof_4  [propext, Quot.sound]
+_private.Four.Form.0.Four.extract._proof_6  [propext, Quot.sound]
+Four.normal_form._proof_2  [propext, Quot.sound]
+Four.normal_form._proof_3  [propext, Quot.sound]
+_private.Four.Form.0.Four.flat_sum  [propext, Quot.sound]
+_private.Four.Form.0.Four.extract._proof_4  [Classical.choice, propext, Quot.sound]
+Four.normal_form._proof_10  [propext, Quot.sound]
+_private.Four.Form.0.Four.extract._proof_1  [propext, Quot.sound]
+Four.normal_form._proof_13  [propext, Quot.sound]
+_private.Four.Form.0.Four.vertical._proof_1  [propext, Quot.sound]
+_private.Four.Form.0.Four.vertical._proof_4  [propext, Quot.sound]
+_private.Four.Form.0.Four.vertical._proof_5  [propext, Quot.sound]
+Four.normal_form._proof_8  [propext, Quot.sound]
+Four.normal_form._proof_9  [propext, Quot.sound]
+_private.Four.Form.0.Four.vertical._proof_10  [propext, Quot.sound]
+_private.Four.Form.0.Four.transpose_col._proof_1  [propext, Quot.sound]
+_private.Four.Form.0.Four.extract._proof_7  [propext, Quot.sound]
+_private.Four.Form.0.Four.vertical._proof_7  [propext, Quot.sound]
+_private.Four.Form.0.Four.vertical._proof_2  [propext, Quot.sound]
+_private.Four.Form.0.Four.vertical._proof_3  [propext, Quot.sound]
+_private.Four.Form.0.Four.counted  [propext, Quot.sound]
+_private.Four.Form.0.Four.extract._proof_2  [propext, Quot.sound]
+Four.normal_form._proof_6  [propext, Quot.sound]
+_private.Four.Form.0.Four.extract._proof_3  [propext, Quot.sound]
+_private.Four.Form.0.Four.flat_sum._proof_1  [propext, Quot.sound]
+_private.Four.Form.0.Four.extract._proof_5  [propext, Quot.sound]
+_private.Four.Form.0.Four.transpose_col  [propext, Quot.sound, Classical.choice]
+Four.normal_form  [propext, Classical.choice, Quot.sound]
+Four.normal_form._proof_11  [propext, Quot.sound]
+Four.normal_form._proof_14  [propext, Quot.sound]
+_private.Four.Form.0.Four.counted._proof_1  [propext, Quot.sound]
+Four.normal_form._proof_12  [propext, Quot.sound]
+_private.Four.Form.0.Four.vertical._proof_6  [propext, Quot.sound]
+_private.Four.Form.0.Four.transpose_col._proof_2  [Classical.choice, propext, Quot.sound]
+_private.Four.Form.0.Four.extract  [propext, Quot.sound, Classical.choice]
+Four.normal_form._proof_7  [propext, Quot.sound]
+Four.normal_form._proof_5  [propext, Quot.sound]
+_private.Four.Form.0.Four.vertical._proof_8  [propext, Quot.sound]
+_private.Four.Form.0.Four.vertical  [propext, Quot.sound, Classical.choice]
+_private.Four.Form.0.Four.vertical._proof_9  [propext, Quot.sound]
+Four.step_cycle._proof_7  [propext, Quot.sound]
+Four.five_periods._proof_6  [propext, Quot.sound]
+Four.distinct4._proof_1  [propext, Quot.sound]
+Four.distinct4._proof_4  [propext, Quot.sound]
+Four.step_cycle._proof_5  [propext, Quot.sound]
+Four.mode_periods._proof_2  [propext, Quot.sound]
+Four.mode_periods._proof_3  [propext, Quot.sound]
+_private.Four.Cycles.0.Four.no_marks._proof_1  [propext, Quot.sound]
+_private.Four.Cycles.0.Four.no_marks._proof_4  [propext, Quot.sound]
+Four.five_periods._proof_1  [propext, Quot.sound]
+Four.five_periods._proof_4  [propext, Quot.sound]
+_private.Four.Cycles.0.Four.no_marks._proof_3  [propext, Quot.sound]
+Four.five_periods._proof_2  [propext, Quot.sound]
+_private.Four.Cycles.0.Four.multiply_period  [Quot.sound, propext]
+Four.six  [propext, Quot.sound]
+Four.five_periods._proof_3  [propext, Quot.sound]
+_private.Four.Cycles.0.Four.no_marks._proof_2  [propext, Quot.sound]
+_private.Four.Cycles.0.Four.multiply_period._proof_1  [propext, Quot.sound]
+Four.six._proof_1  [propext, Quot.sound]
+Four.mode_periods  [propext, Classical.choice, Quot.sound]
+Four.modeLength.eq_1  []
+Four.distinct4._proof_2  [propext, Quot.sound]
+Four.distinct4._proof_3  [propext, Quot.sound]
+Four.Repeats.eq_1  []
+Four.step_cycle  [propext, Quot.sound]
+Four.five_periods._proof_5  [propext, Quot.sound]
+_private.Four.Cycles.0.Four.no_marks  [propext, Quot.sound]
+Four.five_periods  [propext, Quot.sound]
+Four.step_cycle._proof_2  [propext, Quot.sound]
+Four.step_cycle._proof_3  [propext, Quot.sound]
+_private.Four.Cycles.0.Four.repeat_of_dvd  [propext, Quot.sound]
+Four.mode_periods._proof_1  [Classical.choice, propext, Quot.sound]
+Four.mode_periods._proof_4  [propext, Quot.sound]
+Four.step_cycle._proof_6  [propext, Quot.sound]
+Four.distinct4  [propext, Quot.sound]
+Four.step_cycle._proof_1  [propext, Quot.sound]
+Four.step_cycle._proof_4  [propext, Quot.sound]
+Four.realize._proof_1  [propext, Quot.sound]
+Four.realize._proof_4  [propext, Quot.sound]
+Four.realize  [propext, Classical.choice, Quot.sound]
+Four.realize._proof_5  [propext, Quot.sound]
+_private.Four.Exist.0.Four.swapAxes._proof_1  [propext, Quot.sound]
+_private.Four.Exist.0.Four.notVertical._proof_5  [propext, Quot.sound]
+_private.Four.Exist.0.Four.notVertical._proof_1  [Classical.choice, propext, Quot.sound]
+_private.Four.Exist.0.Four.notVertical._proof_4  [propext, Quot.sound]
+Four.realize._proof_7  [propext, Quot.sound]
+_private.Four.Exist.0.Four.swapAxes._proof_2  [Classical.choice, propext, Quot.sound]
+Four.realize._proof_2  [propext, Quot.sound]
+Four.realize._proof_3  [propext, Quot.sound]
+Four.realize._proof_6  [propext, Quot.sound]
+_private.Four.Exist.0.Four.notVertical._proof_2  [propext, Quot.sound]
+_private.Four.Exist.0.Four.notVertical._proof_3  [propext, Quot.sound]
+_private.Four.Exist.0.Four.swapAxes  [propext, Quot.sound, Classical.choice]
+_private.Four.Exist.0.Four.notVertical  [Classical.choice, propext, Quot.sound]
+_private.Four.Unique.0.Four.noReverse  [propext, Quot.sound]
+Four.unique_mode  [propext, Quot.sound, Classical.choice]
+Four.different_modes  [propext, Quot.sound, Classical.choice]
+_private.Four.Unique.0.Four.orientedUnique._proof_1  [propext, Quot.sound]
+_private.Four.Unique.0.Four.orientedUnique  [propext, Quot.sound, Classical.choice]
+_private.Four.Unique.0.Four.front._proof_2  [propext, Quot.sound]
+_private.Four.Unique.0.Four.front._proof_3  [propext, Quot.sound]
+_private.Four.Unique.0.Four.front  [propext, Quot.sound, Classical.choice]
+_private.Four.Unique.0.Four.rectangle._proof_1  [propext, Quot.sound]
+_private.Four.Unique.0.Four.side._proof_2  [propext, Quot.sound]
+_private.Four.Unique.0.Four.side._proof_3  [propext, Quot.sound]
+Four.different_modes._proof_7  [propext, Quot.sound]
+_private.Four.Unique.0.Four.side._proof_1  [propext, Quot.sound]
+_private.Four.Unique.0.Four.side._proof_4  [propext, Quot.sound]
+_private.Four.Unique.0.Four.side  [propext, Quot.sound, Classical.choice]
+_private.Four.Unique.0.Four.side._proof_5  [propext, Quot.sound]
+_private.Four.Unique.0.Four.flipDelta._proof_1  [propext, Quot.sound]
+_private.Four.Unique.0.Four.flipDelta  [propext, Quot.sound, Classical.choice]
+_private.Four.Unique.0.Four.noReverse._proof_5  [propext, Quot.sound]
+_private.Four.Unique.0.Four.front._proof_1  [propext, Quot.sound]
+Four.different_modes._proof_5  [propext, Quot.sound]
+_private.Four.Unique.0.Four.noReverse._proof_4  [propext, Quot.sound]
+Four.different_modes._proof_1  [propext, Quot.sound]
+Four.different_modes._proof_4  [propext, Quot.sound]
+_private.Four.Unique.0.Four.noReverse._proof_1  [propext, Quot.sound]
+Four.unique_mode._proof_1  [propext, Quot.sound]
+_private.Four.Unique.0.Four.noReverse._proof_2  [propext, Quot.sound]
+_private.Four.Unique.0.Four.rectangle  [propext, Quot.sound]
+Four.unique_mode._proof_2  [propext, Quot.sound]
+_private.Four.Unique.0.Four.noReverse._proof_3  [propext, Quot.sound]
+Four.different_modes._proof_3  [propext, Quot.sound]
+Four.unique_mode._proof_3  [propext, Quot.sound]
+Four.different_modes._proof_2  [propext, Quot.sound]
+_private.Four.Unique.0.Four.flipDelta._proof_2  [propext, Quot.sound]
+_private.Four.Unique.0.Four.flipDelta._proof_3  [propext, Quot.sound]
+_private.Four.Unique.0.Four.rectangle._proof_2  [propext, Quot.sound]
+Four.different_modes._proof_8  [propext, Quot.sound]
+_private.Four.Unique.0.Four.orientedUnique._proof_2  [propext, Quot.sound]
+_private.Four.Unique.0.Four.noReverse._proof_6  [propext, Quot.sound]
+Four.different_modes._proof_6  [propext, Quot.sound]
+Four.mixed_periods._proof_1  [propext, Quot.sound]
+_private.Four.Mixed.0.Four.bitUpper._proof_2  [Classical.choice, propext, Quot.sound]
+_private.Four.Mixed.0.Four.bitUpper._proof_3  [Classical.choice, propext, Quot.sound]
+_private.Four.Mixed.0.Four.noOddReturn._proof_2  [propext, Quot.sound]
+_private.Four.Mixed.0.Four.factorOdd._proof_1  [propext, Quot.sound]
+_private.Four.Mixed.0.Four.factorOdd  [propext, Quot.sound]
+_private.Four.Mixed.0.Four.oddMultiple._proof_1  [propext, Quot.sound]
+_private.Four.Mixed.0.Four.toggle  [propext, Quot.sound, Classical.choice]
+_private.Four.Mixed.0.Four.growPeriod  [propext]
+_private.Four.Mixed.0.Four.many  [propext]
+Four.mixed_period_iff._proof_1  [propext, Quot.sound]
+_private.Four.Mixed.0.Four.bitUpper._proof_6  [Classical.choice, propext, Quot.sound]
+Four.mixed_period_iff  [Classical.choice, propext, Quot.sound]
+Four.mixed_periods  [propext, Quot.sound, Classical.choice]
+_private.Four.Mixed.0.Four.oddMultiple  [propext, Quot.sound]
+_private.Four.Mixed.0.Four.swapPeriod  [propext, Classical.choice, Quot.sound]
+_private.Four.Mixed.0.Four.bitUpper._proof_1  [propext, Quot.sound]
+_private.Four.Mixed.0.Four.horizontalFactor  [Classical.choice, propext, Quot.sound]
+_private.Four.Mixed.0.Four.bitUpper._proof_4  [Classical.choice, propext, Quot.sound]
+Four.mixed_periods._proof_2  [propext, Quot.sound]
+Four.mixed_period_iff._proof_2  [propext, Quot.sound]
+Four.mixed_period_iff._proof_3  [propext, Quot.sound]
+_private.Four.Mixed.0.Four.toggle._proof_1  [propext, Quot.sound]
+_private.Four.Mixed.0.Four.bitUpper._proof_7  [propext, Quot.sound]
+_private.Four.Mixed.0.Four.noOddReturn  [propext, Quot.sound, Classical.choice]
+_private.Four.Mixed.0.Four.oddMultiple._proof_2  [propext, Quot.sound]
+_private.Four.Mixed.0.Four.noOddReturn._proof_1  [propext, Quot.sound]
+_private.Four.Mixed.0.Four.factorOdd._proof_2  [propext, Quot.sound]
+_private.Four.Mixed.0.Four.factorOdd._proof_3  [propext, Quot.sound]
+_private.Four.Mixed.0.Four.bitUpper._proof_5  [Classical.choice, propext, Quot.sound]
+_private.Four.Mixed.0.Four.swapPeriod._proof_1  [Classical.choice, propext, Quot.sound]
+_private.Four.Mixed.0.Four.bitUpper  [propext, Quot.sound, Classical.choice]
+_private.Four.Mixed.0.Four.toggle._proof_2  [Classical.choice, propext, Quot.sound]
+_private.Four.Classification.0.Four.turn_cases._proof_1  [propext, Quot.sound]
+_private.Four.Classification.0.Four.turn_cases  [propext, Quot.sound]
+Four.small_case._proof_2  [Classical.choice, propext, Quot.sound]
+_private.Four.Classification.0.Four.main_period._proof_2  [propext, Quot.sound]
+_private.Four.Classification.0.Four.main_period._proof_3  [propext, Quot.sound]
+_private.Four.Classification.0.Four.second_period._proof_1  [propext, Quot.sound]
+_private.Four.Classification.0.Four.second_period._proof_2  [propext, Quot.sound]
+Four.classification  [propext, Classical.choice, Quot.sound]
+_private.Four.Classification.0.Four.turn_cases._proof_2  [propext, Quot.sound]
+_private.Four.Classification.0.Four.second_period  [propext, Classical.choice, Quot.sound]
+_private.Four.Classification.0.Four.main_period  [propext, Classical.choice, Quot.sound]
+_private.Four.Classification.0.Four.main_period._proof_1  [propext, Quot.sound]
+Four.small_case._proof_1  [Classical.choice, propext, Quot.sound]
+Four.small_case  [Classical.choice, propext, Quot.sound]
+_private.Four.Project.0.Four.projectEdge._proof_6  [propext, Quot.sound]
+Four.tight_order  [propext, Quot.sound]
+_private.Four.Project.0.Four.projectEdge._proof_1  [propext, Quot.sound]
+_private.Four.Project.0.Four.projectEdge._proof_4  [propext, Quot.sound]
+_private.Four.Project.0.Four.projectEdge._proof_7  [propext, Quot.sound]
+Four.tight_order._proof_1  [propext, Quot.sound]
+_private.Four.Project.0.Four.projectEdge._proof_2  [propext, Quot.sound]
+_private.Four.Project.0.Four.projectEdge._proof_3  [propext, Quot.sound]
+_private.Four.Project.0.Four.projectEdge._proof_5  [propext, Quot.sound]
+_private.Four.Project.0.Four.projectEdge  [propext, Quot.sound]
+Four.project  [propext, Quot.sound]
+_private.Four.Project.0.Four.projectEdge._proof_8  [propext, Quot.sound]
+_private.Four.Routes.0.Four.reverse_edge._proof_1  [propext, Quot.sound]
+_private.Four.Routes.0.Four.reverse_edge._proof_4  [propext, Quot.sound]
+Four.routes._proof_5  [propext, Quot.sound]
+_private.Four.Routes.0.Four.reverse_edge._proof_2  [propext, Quot.sound]
+_private.Four.Routes.0.Four.reverse_edge._proof_3  [propext, Quot.sound]
+_private.Four.Routes.0.Four.cross_edge  [propext, Quot.sound]
+_private.Four.Routes.0.Four.cross_edge._proof_4  [propext, Quot.sound]
+Four.routes._proof_7  [propext, Quot.sound]
+_private.Four.Routes.0.Four.cross_edge._proof_1  [propext, Quot.sound]
+Four.routes._proof_8  [propext, Quot.sound]
+Four.routes._proof_9  [propext, Quot.sound]
+Four.routes._proof_11  [propext, Quot.sound]
+Four.routes._proof_14  [propext, Quot.sound]
+Four.routes._proof_6  [propext, Quot.sound]
+Four.routes._proof_10  [propext, Quot.sound]
+Four.routes._proof_13  [propext, Quot.sound]
+_private.Four.Routes.0.Four.reverse_edge  [propext, Quot.sound]
+Four.routes._proof_2  [propext, Quot.sound]
+Four.routes._proof_3  [propext, Quot.sound]
+Four.routes  [propext, Quot.sound]
+Four.routes._proof_12  [propext, Quot.sound]
+Four.routes._proof_15  [propext, Quot.sound]
+_private.Four.Routes.0.Four.cross_edge._proof_2  [propext, Quot.sound]
+_private.Four.Routes.0.Four.cross_edge._proof_3  [propext, Quot.sound]
+Four.routes._proof_1  [propext, Quot.sound]
+Four.routes._proof_4  [propext, Quot.sound]
+_private.Four.Slack.0.Four.stair  [propext, Quot.sound]
+_private.Four.Slack.0.Four.iterUp  [propext]
+_private.Four.Slack.0.Four.stair._proof_2  [propext, Quot.sound]
+_private.Four.Slack.0.Four.stair._proof_3  [propext, Quot.sound]
+Four.slack_constant._proof_5  [propext, Quot.sound]
+Four.slack_constant._proof_1  [propext, Quot.sound]
+Four.slack_constant._proof_4  [propext, Quot.sound]
+_private.Four.Slack.0.Four.stair._proof_1  [propext, Quot.sound]
+_private.Four.Slack.0.Four.backwardsPeriod  [propext]
+Four.slack_constant._proof_6  [propext, Quot.sound]
+Four.slack_constant._proof_2  [propext, Quot.sound]
+Four.slack_constant._proof_3  [propext, Quot.sound]
+Four.slack_constant  [propext, Quot.sound]
+_private.Four.Slack.0.Four.iterLeft  [propext]
+_private.Four.Dilation.0.Four.five_residue._proof_5  [propext, Quot.sound]
+Four.dilation._proof_5  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.residue  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_7  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_22  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.all_five._proof_1  [Classical.choice, propext, Quot.sound]
+_private.Four.Dilation.0.Four.all_five._proof_4  [Classical.choice, propext, Quot.sound]
+_private.Four.Dilation.0.Four.residue._proof_3  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_8  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_9  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.residue._proof_2  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_21  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.residue._proof_6  [propext, Quot.sound]
+Four.dilation  [propext, Classical.choice, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_11  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_14  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_16  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_20  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_25  [Classical.choice, propext, Quot.sound]
+Four.dilation._proof_11  [propext, Quot.sound]
+Four.dilation._proof_9  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_24  [Classical.choice, propext, Quot.sound]
+Four.dilation._proof_8  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.residue._proof_1  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.residue._proof_4  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.all_five._proof_2  [Classical.choice, propext, Quot.sound]
+_private.Four.Dilation.0.Four.all_five._proof_3  [Classical.choice, propext, Quot.sound]
+_private.Four.Dilation.0.Four.raiseColor._proof_2  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_6  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.raiseColor._proof_3  [propext, Quot.sound]
+Four.dilation._proof_10  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_23  [propext, Quot.sound]
+Four.dilation._proof_6  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.raiseColor._proof_4  [Classical.choice, propext, Quot.sound]
+_private.Four.Dilation.0.Four.all_five._proof_5  [Classical.choice, propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_13  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_10  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.raiseColor._proof_1  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_18  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_3  [propext, Quot.sound]
+Four.dilation._proof_1  [propext, Quot.sound]
+Four.dilation._proof_4  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_2  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue  [propext, Quot.sound, Classical.choice]
+_private.Four.Dilation.0.Four.five_residue._proof_12  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.raiseColor  [propext, Quot.sound, Classical.choice]
+Four.mirror.eq_1  []
+_private.Four.Dilation.0.Four.five_residue._proof_15  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.residue._proof_5  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.all_five  [Classical.choice, propext, Quot.sound]
+Four.dilation._proof_7  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_17  [propext, Quot.sound]
+Four.dilation._proof_3  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_1  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_19  [propext, Quot.sound]
+_private.Four.Dilation.0.Four.five_residue._proof_4  [propext, Quot.sound]
+Four.dilation._proof_2  [propext, Quot.sound]
+Four.no_constant_step._proof_1  [propext, Quot.sound]
+Four.no_constant_step._proof_4  [propext, Quot.sound]
+Four.no_constant_step._proof_2  [propext, Quot.sound]
+Four.no_constant_step._proof_3  [propext, Quot.sound]
+Four.no_constant_step._proof_10  [propext, Quot.sound]
+Four.no_constant_step._proof_8  [propext, Quot.sound]
+Four.no_constant_step._proof_9  [propext, Quot.sound]
+Four.factor_optimum._proof_1  [propext, Quot.sound]
+Four.factor_optimum._proof_4  [propext, Quot.sound]
+Four.no_constant_step._proof_6  [propext, Quot.sound]
+Four.factor_optimum  [propext, Quot.sound]
+Four.no_affine._proof_1  [propext, Quot.sound]
+Four.no_affine  [propext, Quot.sound, Classical.choice]
+Four.no_constant_step  [propext, Quot.sound, Classical.choice]
+Four.factor_optimum._proof_2  [propext, Quot.sound]
+Four.factor_optimum._proof_3  [propext, Quot.sound]
+Four.no_constant_step._proof_7  [propext, Quot.sound]
+Four.no_constant_step._proof_5  [propext, Quot.sound]
+axiom audit OK  770 constants, 731 theorem constants including generated ones
+exit 0
+PASS

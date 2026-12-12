@@ -1,0 +1,6 @@
+name = "circularFourDistances"
+version = "1.0.0"
+defaultTargets = ["Four"]
+
+[[lean_lib]]
+name = "Four"
